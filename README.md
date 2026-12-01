@@ -1,9 +1,7 @@
-# Channel Eleven (play)
+# Channel Eleven (play) is now CHANNEL 62
 
-Hosted build of [Channel Eleven](https://throwryuken.github.io/channel-eleven-play/), a phosphor megacorp ident generator. This repo holds only the built single-file HTML; there is no source and nothing secret here.
+Channel Eleven was renamed **CHANNEL 62** in v3.0.0, and it now lives at https://throwryuken.github.io/channel-62/ (repo throwryuken/channel-62).
 
-v2.0.0 (index.html) is Phosphor-only, with a boot prelude, the megacorp generator, overlays, signal damage, vector backdrops, 19 sound layers, directed presets and per-element switches.
+`index.html` here is a tiny redirect page. It forwards to CHANNEL 62 with the hash kept (`location.replace`, no fetch), so old shared links keep working. CHANNEL 62 then sends v1.0–v1.2 and v1.3 Classic links on to https://throwryuken.github.io/channel-eleven-classic/.
 
-The Classic idents now live at https://throwryuken.github.io/channel-eleven-classic/. Old v1.0–v1.2 links and v1.3 Classic links opened here redirect there with the hash intact.
-
-Older builds are kept as channel-eleven-v1.0.1.html, channel-eleven-v1.1.0.html, channel-eleven-v1.2.0.html and channel-eleven-v1.3.0.html.
+Older builds are kept here as channel-eleven-v1.0.1.html, channel-eleven-v1.1.0.html, channel-eleven-v1.2.0.html, channel-eleven-v1.3.0.html and channel-eleven-v2.0.0.html.
